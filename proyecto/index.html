@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jardín Botánico - Plantel 01</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#69ca69;
+    color:#333;
+    line-height:1.6;
+}
+
+
+
+header{
+    background:#14532d;
+    color:white;
+    padding:20px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h1{
+    font-size:28px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#86efac;
+}
+
+
+
+.hero{
+    height:90vh;
+    background:url('img/jardin1.jpg') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero .contenido{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:15px;
+}
+
+.hero h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+}
+
+
+
+section{
+    padding:60px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#166534;
+    font-size:38px;
+}
+
+
+
+.info{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.info img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}
+
+
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#166534;
+}
+
+
+
+.video{
+    text-align:center;
+}
+
+.video iframe{
+    width:90%;
+    height:500px;
+    border-radius:15px;
+}
+
+
+
+footer{
+    background:#14532d;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+
+@media(max-width:768px){
+
+    .hero h2{
+        font-size:35px;
+    }
+
+    .info{
+        grid-template-columns:1fr;
+    }
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:10px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<h1>🌿 Jardín Botánico Plantel 01</h1>
+
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#historia">Historia</a></li>
+<li><a href="#plantas">Plantas</a></li>
+<li><a href="#galeria">Galería</a></li>
+<li><a href="#video">Video</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<section class="hero" id="inicio">
+
+<div class="contenido">
+<h2>Jardín Botánico del Plantel 01</h2>
+
+<p>
+Un espacio dedicado al cuidado de la naturaleza,
+la educación ambiental y la conservación de especies vegetales.
+</p>
+
+</div>
+
+</section>
+
+
+
+<section id="historia">
+
+<h2>Historia del Jardín Botánico</h2>
+
+<div class="info">
+
+<div>
+
+<p>
+El Jardín Botánico del Plantel 01 es un proyecto educativo y ambiental
+creado con el propósito de promover el respeto y la conservación
+de la biodiversidad en la comunidad escolar.
+</p>
+
+<br>
+
+<p>
+Este espacio permite a los estudiantes aprender sobre diferentes
+tipos de plantas, especies regionales y la importancia del cuidado
+del medio ambiente.
+</p>
+
+<br>
+
+<p>
+Además, el jardín funciona como un área de convivencia y aprendizaje,
+donde se realizan actividades ecológicas, proyectos escolares y
+campañas de concientización ambiental.
+</p>
+
+</div>
+
+<div>
+<img src="./jardin14.jpeg" alt="Jardín Botánico">
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="plantas">
+
+<h2>Tipos de Plantas</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌵 Cactáceas</h3>
+<p>
+Las cactáceas son plantas adaptadas a climas secos y representan
+una parte importante de la flora regional.
+</p>
+</div>
+
+<div class="card">
+<h3>🌿 Plantas Medicinales</h3>
+<p>
+Muchas plantas del jardín poseen propiedades medicinales
+utilizadas tradicionalmente en México.
+</p>
+</div>
+
+<div class="card">
+<h3>🌳 Árboles Regionales</h3>
+<p>
+El jardín cuenta con especies de árboles que ayudan a
+mejorar el ambiente y proporcionar sombra.
+</p>
+</div>
+
+<div class="card">
+<h3>🌺 Plantas Ornamentales</h3>
+<p>
+Las plantas ornamentales brindan belleza y color al jardín,
+además de atraer insectos polinizadores.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<h2>Importancia del Jardín Botánico</h2>
+
+<div class="info">
+
+<div>
+<img src="./jardin9.jpg" alt="Naturaleza">
+</div>
+
+<div>
+
+<p>
+Los jardines botánicos son fundamentales para la conservación
+de especies vegetales y la educación ambiental.
+</p>
+
+<br>
+
+<p>
+Gracias a estos espacios, los estudiantes pueden aprender
+sobre biodiversidad, sustentabilidad y protección del entorno natural.
+</p>
+
+<br>
+
+<p>
+También fomentan valores ecológicos y promueven una mayor
+conciencia sobre el cuidado del planeta.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="galeria">
+
+<h2>Galería de Imágenes</h2>
+
+<div class="galeria">
+
+<img src="./jardin1.jpg" alt="">
+<img src="./jardin3.jpg" alt="">
+<img src="./jardin12.jpg" alt="">
+<img src="./jardin6.jpg" alt="">
+<img src="./jardin7.jpg" alt="">
+<img src="./jardin8.jpg" alt="">
+<img src="./jardin2.jpg" alt="">
+<img src="./jardin4.jpg" alt="">
+
+
+</div>
+
+</section>
+
+
+
+<section id="video">
+
+<h2>Video del Jardín Botánico</h2>
+
+<div class="video">
+
+<iframe 
+src="https://www.youtube.com/embed/tgbNymZ7vq"
+title="Video Jardín Botánico"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<h2>Datos Interesantes</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌎 Educación Ambiental</h3>
+<p>
+El jardín ayuda a crear conciencia ecológica entre los estudiantes.
+</p>
+</div>
+
+<div class="card">
+<h3>💧 Cuidado del Agua</h3>
+<p>
+Se utilizan prácticas para el ahorro y aprovechamiento responsable del agua.
+</p>
+</div>
+
+<div class="card">
+<h3>🐝 Biodiversidad</h3>
+<p>
+Muchas especies de insectos y aves visitan el jardín diariamente.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<div class="info">
+
+<div>
+
+<p><strong>Escuela:</strong> Colegio de Bachilleres Plantel 01</p>
+
+<br>
+
+<p><strong>Ubicación:</strong> La Paz, Baja California Sur</p>
+
+<br>
+
+<p><strong>Proyecto:</strong> Jardín Botánico Escolar</p>
+
+<br>
+
+<p>
+Este proyecto fue realizado con fines educativos para promover
+el cuidado del medio ambiente y la importancia de las plantas.
+</p>
+
+</div>
+
+<div>
+<img src="img/jardin4.jpg" alt="">
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Jardín Botánico Plantel 01 | Proyecto Escolar
+</p>
+
+</footer>
+
+</body>
+</html>
